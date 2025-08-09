@@ -1,6 +1,5 @@
 import { Outlet, useLoaderData } from "react-router-dom";
 import Nav from "../components/Nav";
-import wave from "../assets/wave.svg";
 import { fetchData } from "../helpers";
 
 export function mainLoader() {
@@ -17,7 +16,6 @@ const Main = () => {
       <main>
         <Outlet />
       </main>
-      <img src={wave} alt="" className="wave-decoration" />
     </div>
   );
 };
